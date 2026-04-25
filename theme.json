@@ -1,0 +1,11 @@
+{
+  "primary_color": "blue",
+  "secondary_color": "emerald",
+  "hero_gradient": "from-blue-800 via-blue-900 to-slate-950",
+  "contact_gradient": "from-emerald-800 via-emerald-900 to-slate-950",
+  "font_heading": "system-ui",
+  "font_body": "system-ui",
+  "font_google_import": "",
+  "brand_personality": "מהימן, קהילתי, מקצועי וקרוב",
+  "logo_emoji": "Wrench"
+}
